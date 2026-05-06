@@ -8,7 +8,7 @@ datasource db {
 
 model Tarefas{
   id Int @id @default(autoincrement())
-  nome String
+  nome String 
   img String 
   dataInicio String
   dataFinal String
